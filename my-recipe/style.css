@@ -1,0 +1,44 @@
+body {
+      background-image: url(ks.jpg);
+      background-size: cover;
+      margin: 0px;
+    }
+h1   {
+      text-align: center;
+      cursor: pointer;
+    }
+p   {
+    text-decoration:none;
+    text-transform: fantasy;
+    text-align: left;
+    line-height: 50px;
+    font-size: 180%;
+    font-style: italic;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    }
+li  {
+    font-weight: bold;
+    font-size: 180%;
+    }  
+ .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+        }        
+img:hover{
+      transform: scale(1.1);
+        }   
+     img {
+      margin: 10px;
+        transition: all 1s;
+        height:auto;
+        width: 350px;
+        } 
+ footer  {
+      text-align: center;
+      font-style: italic;
+      font-weight: bold;
+      text-transform: fantasy;
+      font-size: 20px;
+      }            
